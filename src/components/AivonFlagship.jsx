@@ -90,10 +90,10 @@ const AivonFlagship = () => {
         <div className='flex flex-col sm:flex-row items-start sm:items-center gap-3 p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-gold/20 via-tertiary to-black-100 border border-gold/30'>
           <div className='flex-1 space-y-0.5'>
             <p className='text-white font-semibold text-sm'>See it live in production</p>
-            <p className='text-secondary text-xs font-mono'>aivon-dashboard.vercel.app</p>
+            <p className='text-secondary text-xs font-mono'>myaivon-ai.vercel.app</p>
           </div>
           <a
-            href='https://aivon-dashboard.vercel.app/'
+            href='https://myaivon-ai.vercel.app/'
             target='_blank'
             rel='noopener noreferrer'
             className='bg-gradient-to-r from-gold to-[#b9792e] hover:opacity-90 text-[#17130e] font-bold text-sm px-5 py-2.5 rounded-xl shadow-lg shadow-gold/25 flex items-center gap-2 transition-all active:scale-95 flex-shrink-0'
